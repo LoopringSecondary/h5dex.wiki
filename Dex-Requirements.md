@@ -5,7 +5,7 @@
 
 ## Dex 关键功能
 - 在应用内部的
-- 在应用外部的逻辑
+- 在应用外部的逻辑: authbyaddress
 
 ## Loopr-IOS
 - 流程：自动授权
@@ -29,7 +29,11 @@
   - orders filters 高优先级
   - switch wallet 低优先级
   - setting 低优先级
-## 
+
+## 其他
+ - wallet dapp
+
+
 
 
 
