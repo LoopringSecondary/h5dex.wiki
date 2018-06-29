@@ -8,12 +8,15 @@
 - 在应用外部的逻辑: authbyaddress
 
 ## Loopr-IOS
-- 流程：自动授权
+
 - 授权相关问题
    - 应用间授权
    - 批量授权
 
 ## Dex 主功能
+- auth模块
+  - 授权自动跳转
+  - wallet的url都禁掉
 - Notification
   - 封装一套统一的notification
 - tickers
