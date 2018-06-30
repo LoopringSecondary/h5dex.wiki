@@ -1,19 +1,15 @@
-## 看起来像原生应用
-- tap 给用户反馈
-- 默认所有的数据不能select
-- 不能放大缩小
+
 
 ## Dex 关键功能
-- 在应用内部的
-- 在应用外部的逻辑: authbyaddress
-
-## Loopr-IOS
-
-- 授权相关问题
-   - 应用间授权
-   - 批量授权
-
-## Dex 主功能
+- wallet 模块/dapp
+- auth 模块
+   - wallet dapp
+   - 在应用外部的逻辑: 
+      -authbyaddress
+- theme 模块
+   - dark theme
+   - 不同的钱包调用不同的theme,引用
+- 项目入口的请求和数据层的优化
 - auth模块
   - 授权自动跳转
   - wallet的url都禁掉
@@ -33,8 +29,18 @@
   - switch wallet 低优先级
   - setting 低优先级
 
-## 其他
- - wallet dapp
+
+## Loopr-IOS 需求
+- 授权相关问题
+   - 应用间授权
+   - 批量授权
+
+
+## 其他需求
+- ✅看起来像原生应用：
+   - ✅用户的tap和click需要有反馈 
+   - ✅默认所有的数据不能select
+   - ✅不能放大缩小
 
 
 
