@@ -1,3 +1,7 @@
+待完成
+- convert 优化
+- favorites 数字
+
 
 
 ## Dex 关键功能
