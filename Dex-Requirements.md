@@ -1,7 +1,11 @@
+
 待完成
 - convert 优化
+- notification 数量
+- order detail 错误提示
+- usercenter
 - favorites 数字
-
+- convert
 
 
 ## Dex 关键功能
