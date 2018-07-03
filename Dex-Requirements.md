@@ -2,6 +2,7 @@
 #### For Imtoken 
 
 - AmountHelper: 如果balance 为0 就隐藏balance @du
+- AmountHelper: balance 显示 对应的 token.left 数量 @du
 - markets 排序 @du
 - markets 搜索 @du
 - 任务：todos list socket @li
