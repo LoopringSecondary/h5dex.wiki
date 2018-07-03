@@ -1,11 +1,19 @@
 
-待完成
-- convert 优化
-- notification 数量
-- order detail 错误提示
-- usercenter
-- favorites 数字
-- convert
+#### For Imtoken 
+
+- AmountHelper: 如果balance 为0 就隐藏balance @du
+- markets 排序 @du
+- markets 搜索 @du
+- 任务：todos list socket @li
+- 任务：todos数量 @li
+- HelperOfTokenActions: 下单页隐藏掉买入按钮 + locales @li 
+- convert 优化 @hou
+- order detail 错误提示 @hou
+- usercenter @hou
+- markets favorites 添加数量 @hou
+
+
+
 
 
 ## Dex 关键功能
