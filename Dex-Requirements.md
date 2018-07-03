@@ -14,7 +14,8 @@
 - usercenter @hou
 - markets favorites 添加数量 @hou
 - notification 交互优化
-- markets list 最后一行和 tabs 重叠
+- markets list 最后一行和 tabs 重叠 @hou
+- imtoken 和 tokenest 两套theme在一套代码里完成 @hou
 
 
 ## Dex 关键功能
