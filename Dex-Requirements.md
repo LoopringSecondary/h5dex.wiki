@@ -3,6 +3,7 @@
 
 - AmountHelper: 如果balance 为0 就隐藏balance @du
 - AmountHelper: balance 显示 对应的 token.left 数量 @du
+- AmountHelper：slider 拖动 在 ios 系统里有问题
 - markets 排序 @du
 - markets 搜索 @du
 - 任务：todos list socket @li
