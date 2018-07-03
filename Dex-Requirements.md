@@ -14,7 +14,7 @@
 - usercenter @hou
 - markets favorites 添加数量 @hou
 - notification 交互优化
-
+- markets list 最后一行和 tabs 重叠
 
 
 ## Dex 关键功能
