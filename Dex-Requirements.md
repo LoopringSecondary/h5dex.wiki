@@ -24,7 +24,7 @@
   - 输入内容后无法更改  输入未做限制，可以输入中文
   - 选择自定义 GAS后 拖动滚动条大概率误操作为返回上一页面（所有滑动条）
   - 点击输入框后，按其它任意区域会收回（iphone6 PLUS）
-- 签名并下单，无法设置
+- ✅签名并下单，无法设置 @hou
   - 撮合费(手续费)
   - 订单有效期（交互）
 - 发布imtoken之前的活动
@@ -34,7 +34,6 @@
 - markets 搜索 @du @hou
 - convert 优化 @hou
 - AmountHelper：slider 拖动 有问题 @du
-
 - ✅AmountHelper: 如果balance 为0 就隐藏balance @du
 - ✅AmountHelper: balance 显示 对应的 token.left 数量 @du
 - ✅markets 排序 @du
@@ -46,7 +45,7 @@
 - ✅usercenter @hou
 - ✅notification 交互优化 @du
 - ✅markets list 最后一行和 tabs 重叠 @hou
-- ✅订单详情-查看详情-弹框不收回，遮罩层还能滑动
+- ✅订单详情-查看详情-弹框不收回，遮罩层还能滑动 @hou
 
 ## Loopr-IOS 需求
 - 授权相关问题
