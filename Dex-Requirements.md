@@ -19,6 +19,9 @@
 
 #### For Imtoken 
 
+- 发布imtoken之前的活动
+- error code 和 用户提示 @wuxiaolu
+- 用户协议 和 服务协议 @li @hou
 - ✅AmountHelper: 如果balance 为0 就隐藏balance @du
 - ✅AmountHelper: balance 显示 对应的 token.left 数量 @du
 - AmountHelper：slider 拖动 有问题 @du
@@ -27,7 +30,6 @@
 - ✅任务：todos list socket @li
 - ✅任务：todos数量 @li
 - ✅HelperOfTokenActions: 下单页隐藏掉买入按钮 + locales @li 
-- 用户协议 和 服务协议 @hou
 - convert 优化 @hou
 - order detail 错误提示 @hou
 - order status 
