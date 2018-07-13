@@ -19,11 +19,22 @@
 - 自适应问题：320的屏幕会有各种问题
 
 #### For Imtoken 
-
+- convert
+  - 转换：点击输入框后，按其它任意区域会收回
+  - 输入内容后无法更改  输入未做限制，可以输入中文
+  - 选择自定义 GAS后 拖动滚动条大概率误操作为返回上一页面（所有滑动条）
+  - 点击输入框后，按其它任意区域会收回（iphone6 PLUS）
+- 签名并下单，无法设置
+  - 撮合费(手续费)
+  - 订单有效期（交互）
 - 发布imtoken之前的活动
 - error code 和 用户提示 @wuxiaolu
+- order相关的notification @du
 - 用户协议 和 服务协议 @li @hou
+- markets 搜索 @du @hou
+- convert 优化 @hou
 - AmountHelper：slider 拖动 有问题 @du
+
 - ✅AmountHelper: 如果balance 为0 就隐藏balance @du
 - ✅AmountHelper: balance 显示 对应的 token.left 数量 @du
 - ✅markets 排序 @du
@@ -34,37 +45,26 @@
 - ✅order status 
 - ✅usercenter @hou
 - ✅notification 交互优化 @du
-- markets 搜索 @du @hou
-- convert 优化 @hou
-- markets favorites 添加数量 @hou
-- markets list 最后一行和 tabs 重叠 @hou
-- 封装一套统一的notification
+- ✅markets list 最后一行和 tabs 重叠 @hou
+- ✅订单详情-查看详情-弹框不收回，遮罩层还能滑动
 
 ## Loopr-IOS 需求
 - 授权相关问题
    - 应用间授权
    - 批量授权
 
-
 ## 其他需求
 - ✅看起来像原生应用：
    - ✅用户的tap和click需要有反馈 
    - ✅默认所有的数据不能select
    - ✅不能放大缩小
-
-
 ## from tokenest
 
 - ✅通知的消息加载慢
 - ✅选择买入货币 点击“数量”后显示的货币单位内容需优化 
-- convert
-  - 转换：点击输入框后，按其它任意区域会收回
-  - 输入内容后无法更改  输入未做限制，可以输入中文
-  - 选择自定义 GAS后 拖动滚动条大概率误操作为返回上一页面（所有滑动条）
-  - 点击输入框后，按其它任意区域会收回（iphone6 PLUS）
-- 下单和订单详情
-  - 签名并下单，无法设置 撮合费和订单有效期
-  - 订单详情-查看详情-弹框不收回，遮罩层还能滑动
+
+
+
 
 
 
