@@ -11,6 +11,7 @@
   - orders filters 高优先级
   - switch wallet 低优先级
   - setting 低优先级
+- order list 的优化：增加整个list的错误提示，增加单个order的错误提示？
 
 #### 新发现的问题
 
@@ -22,24 +23,22 @@
 - 发布imtoken之前的活动
 - error code 和 用户提示 @wuxiaolu
 - 用户协议 和 服务协议 @li @hou
+- AmountHelper：slider 拖动 有问题 @du
 - ✅AmountHelper: 如果balance 为0 就隐藏balance @du
 - ✅AmountHelper: balance 显示 对应的 token.left 数量 @du
-- AmountHelper：slider 拖动 有问题 @du
 - ✅markets 排序 @du
-- markets 搜索 @du @hou
 - ✅任务：todos list socket @li
 - ✅任务：todos数量 @li
 - ✅HelperOfTokenActions: 下单页隐藏掉买入按钮 + locales @li 
+- ✅order detail 错误提示 @hou
+- ✅order status 
+- ✅usercenter @hou
+- ✅notification 交互优化 @du
+- markets 搜索 @du @hou
 - convert 优化 @hou
-- order detail 错误提示 @hou
-- order status 
-- usercenter @hou
 - markets favorites 添加数量 @hou
-- notification 交互优化 @hou
 - markets list 最后一行和 tabs 重叠 @hou
 - 封装一套统一的notification
-
-
 
 ## Loopr-IOS 需求
 - 授权相关问题
