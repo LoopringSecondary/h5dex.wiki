@@ -36,6 +36,7 @@
 - 用户协议 和 服务协议 @li @hou
 - markets 搜索 @du @hou
 - AmountHelper：slider 拖动 有问题 @du
+- 自动化部署问题 https://www.npmjs.com/package/gh-pages
 - ✅AmountHelper: 如果balance 为0 就隐藏balance @du
 - ✅AmountHelper: balance 显示 对应的 token.left 数量 @du
 - ✅markets 排序 @du
