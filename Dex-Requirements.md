@@ -2,7 +2,6 @@
 
 
 #### imTokenDEX V2
-
 - auth：点击imtoken进行auth，点击loopr进行auth,或者输入adress进行auth，或者直接跳过auth
 - orderConfirm：选择钱包进行签名授权：loopr/imtoken
 - Dark Theme
@@ -10,7 +9,6 @@
   - theme解决方案1：build 文件
   - theme解决方案2：动态的设置color
   - imtoken 和 tokenest 两套theme在一套代码里完成 @hou
-
 - 做市商活动：激励早期交易者
 
 #### imTokenDEX V1.1
@@ -25,7 +23,6 @@
   - 加上法币价格：价格和价格助手
   - 下单页的深度的显示更加直接 
   - token页列表优化：加上授权信息？
-
 - 自适应问题：320的屏幕会有各种问题 @houzongbao @du
 - 设置过期时间 ttl helper @du
 - 签名并下单页增加 关闭按钮 @du
@@ -33,7 +30,6 @@
 - 任务 帮助和提示信息 @du
 - imtoken 授权页的locales @du
 - trade view 的charts @du
-
 - 顶部的进度条一直在加载 @li
 - 任务页授权中bug @li
 - 输入键盘的确认按钮的locales @li
