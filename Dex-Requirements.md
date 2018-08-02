@@ -1,8 +1,6 @@
 
 ## 其他
-- theme解决方案1：build 文件
-- theme解决方案2：动态的设置color
-- imtoken 和 tokenest 两套theme在一套代码里完成 @hou
+
 - authByAddress 的逻辑和流程
 - enable UX优化
 - actions UX 优化
@@ -16,17 +14,34 @@
   - 授权：授权消耗油费，授权发送以太交易
   - 取消：取消订单不消耗与非
 
-#### 新发现的问题
 
+#### imTokenDEX V2
+
+- auth：点击imtoken进行auth，点击loopr进行auth,或者输入adress进行auth，或者直接跳过auth
+- orderConfirm：选择钱包进行签名授权：loopr/imtoken
+- Dark Theme
+- theme可配置
+  - theme解决方案1：build 文件
+  - theme解决方案2：动态的设置color
+  - imtoken 和 tokenest 两套theme在一套代码里完成 @hou
+- Charts
+
+#### imTokenDEX V1.1
+- 自适应问题：320的屏幕会有各种问题
+- 优化
+ - 下单页
+ - 任务页
+ - Convert 页
+ - 订单列表页
 - 首屏加载速度缓慢：移动4G网络下，电信网络和联通网络没问题
-  - 文件大小： nginx gzip
+  - ✅文件大小： nginx gzip
   - remove antd (icon + spin) 或者只用其中一个组件
   - webpack 配置
-  - 整站 cdn 加速 (待定)
+  - 整站 cdn 加速 (国内CDN需要备案)
 
-- 自适应问题：320的屏幕会有各种问题
 
 #### For Imtoken 
+
 - convert优化 @hou
   - ✅输入内容后无法更改  输入未做限制，可以输入中文
   - ✅选择自定义 GAS后 拖动滚动条大概率误操作为返回上一页面（所有滑动条）
