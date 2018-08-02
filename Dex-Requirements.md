@@ -25,6 +25,7 @@
   - token页列表优化：加上授权信息？
 - 自适应问题：320的屏幕会有各种问题 @houzongbao @du
 - 设置过期时间 ttl helper @du
+- 下单时的各种 toast 提示，设置 mask false
 - 签名并下单页增加 关闭按钮 @du
 - convert 帮助信息 @du
 - 任务 帮助和提示信息 @du
