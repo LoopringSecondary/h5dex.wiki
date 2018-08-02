@@ -1,7 +1,5 @@
 
 ## 其他
-
-- authByAddress 的逻辑和流程
 - enable UX优化
 - actions UX 优化
 - UserCenter
@@ -25,19 +23,32 @@
   - theme解决方案2：动态的设置color
   - imtoken 和 tokenest 两套theme在一套代码里完成 @hou
 - Charts
+- 做市商活动：激励早期交易者
 
 #### imTokenDEX V1.1
-- 自适应问题：320的屏幕会有各种问题
-- 优化
- - 下单页
- - 任务页
- - Convert 页
- - 订单列表页
-- 首屏加载速度缓慢：移动4G网络下，电信网络和联通网络没问题
+
+- 重点：首屏加载速度缓慢：移动4G网络下，电信网络和联通网络没问题 @hou
   - ✅文件大小： nginx gzip
   - remove antd (icon + spin) 或者只用其中一个组件
   - webpack 配置
   - 整站 cdn 加速 (国内CDN需要备案)
+- 重点：下单后订单反馈 @hou
+- 重点：转换，授权之后的体验 带领
+- 自适应问题：320的屏幕会有各种问题 @hou
+- 签名并下单页增加 关闭按钮 @du
+- 顶部的进度条一直在加载 @du
+- convert 帮助
+- 任务页 帮助和提示信息
+- 下单页优化
+  - 加上法币价格：价格和价格助手
+  - 下单页的深度的显示更加直接
+- token页列表优化：加上授权信息？
+- 设置过期时间 ttl helper @du
+- 设置手续费？待定
+- 其他
+ - Convert 页
+ - 订单列表页
+ - enbale 优化
 
 
 #### For Imtoken 
