@@ -10,7 +10,7 @@
   - theme解决方案1：build 文件
   - theme解决方案2：动态的设置color
   - imtoken 和 tokenest 两套theme在一套代码里完成 @hou
-- Charts
+
 - 做市商活动：激励早期交易者
 
 #### imTokenDEX V1.1
@@ -21,20 +21,26 @@
   - webpack 配置
   - 整站 cdn 加速 (国内CDN需要备案)
 - 重点：下单后订单反馈 @hou
-- 自适应问题：320的屏幕会有各种问题 @hou
-- 签名并下单页增加 关闭按钮 @du
-- 顶部的进度条一直在加载 @du
-- convert 帮助
-- 任务页 帮助和提示信息
-- 下单页优化
+- 下单页优化 @hou
   - 加上法币价格：价格和价格助手
-  - 下单页的深度的显示更加直接
-- token页列表优化：加上授权信息？
+  - 下单页的深度的显示更加直接 
+  - token页列表优化：加上授权信息？
+
+- 自适应问题：320的屏幕会有各种问题 @houzongbao @du
 - 设置过期时间 ttl helper @du
-- 设置手续费？待定
+- 签名并下单页增加 关闭按钮 @du
+- convert 帮助信息 @du
+- 任务 帮助和提示信息 @du
+- imtoken 授权页的locales @du
+- trade view 的charts @du
+
+- 顶部的进度条一直在加载 @li
+- 任务页授权中bug @li
+- 输入键盘的确认按钮的locales @li
 
 
 ## 其他
+- 设置手续费？待定
 - enable UX优化
 - actions UX 优化
 - UserCenter
