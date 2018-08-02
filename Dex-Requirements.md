@@ -1,16 +1,4 @@
 
-## 其他
-- enable UX优化
-- actions UX 优化
-- UserCenter
-  - fills filters 高优先级
-  - orders filters 高优先级
-  - switch wallet 低优先级
-  - setting 低优先级
-- order list 的优化：增加整个list的错误提示，增加单个order的错误提示？
-- 小白用户对 授权 和 WETH的问题还是有很大的困惑
-  - 授权：授权消耗油费，授权发送以太交易
-  - 取消：取消订单不消耗与非
 
 
 #### imTokenDEX V2
@@ -45,10 +33,20 @@
 - token页列表优化：加上授权信息？
 - 设置过期时间 ttl helper @du
 - 设置手续费？待定
-- 其他
- - Convert 页
- - 订单列表页
- - enbale 优化
+
+
+## 其他
+- enable UX优化
+- actions UX 优化
+- UserCenter
+  - fills filters 高优先级
+  - orders filters 高优先级
+  - switch wallet 低优先级
+  - setting 低优先级
+- order list 的优化：增加整个list的错误提示，增加单个order的错误提示？
+- 小白用户对 授权 和 WETH的问题还是有很大的困惑
+  - 授权：授权消耗油费，授权发送以太交易
+  - 取消：取消订单不消耗与非
 
 
 #### For Imtoken 
