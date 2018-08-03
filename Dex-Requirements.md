@@ -12,9 +12,9 @@
 - 做市商活动：激励早期交易者
 
 #### imTokenDEX V1.1
-
 - 重点：首屏加载速度缓慢：移动4G网络下，电信网络和联通网络没问题 @hou
   - ✅文件大小： nginx gzip
+  - ✅remove 无用的一些libs
   - remove antd (icon + spin) 或者只用其中一个组件
   - webpack 配置
   - 整站 cdn 加速 (国内CDN需要备案)
@@ -23,18 +23,18 @@
   - 加上法币价格：价格和价格助手
   - 下单页的深度的显示更加直接 
   - token页列表优化：加上授权信息？
-- 自适应问题：320的屏幕会有各种问题 @houzongbao @du
-- 设置过期时间 ttl helper @du
-- 下单时的各种 toast 提示，设置 mask false @du
-- 签名并下单页增加 关闭按钮 @du
-- convert 帮助信息 @du
-- 任务 帮助和提示信息 @du
+- ✅自适应问题：320的屏幕会有各种问题 @hou
+- ✅设置过期时间 ttl helper @du
+- ✅下单时的各种 toast 提示，设置 mask false @du
+- ✅签名并下单页增加 关闭按钮 @du
 - imtoken 授权页的locales @du
 - trade view 的charts @du
+- ✅输入键盘的确认按钮的locales @li
 - 顶部的进度条一直在加载 @li
-- 任务页授权中bug @li
-- 输入键盘的确认按钮的locales @li
-
+- 任务页授权中bug @li @小露
+文案
+- convert帮助信息 
+- 任务帮助和提示信息
 
 ## 其他
 - 设置手续费？待定
